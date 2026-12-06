@@ -6,6 +6,12 @@
 
 ## 🎬 O software rodando (demo real)
 
+## 🎥 Vídeo narrado (1min06)
+
+![video](assets/demo.mp4)
+
+## 🖼️ Demo em GIF
+
 ![Demo](assets/demo-kds.gif)
 
 ## Display de cozinha real
