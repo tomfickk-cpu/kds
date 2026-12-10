@@ -8,7 +8,7 @@
 
 ## 🎥 Vídeo narrado (1min06)
 
-![video](assets/demo.mp4)
+https://github.com/user-attachments/assets/df2e7c23-0a7b-44e0-82f4-f150135e0eef
 
 ## 🖼️ Demo em GIF
 
